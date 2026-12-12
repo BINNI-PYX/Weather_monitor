@@ -5,7 +5,14 @@ app = Flask(__name__) # переменная которая хранит экз�
 
 @app.route('/') # декоратор, который связывает URL с функцией
 def home():
-    return render_template('index.html') # возвращает HTML-шаблон 
+    city = 'Moscow'
+    temperature = 20
+    return render_template(
+        'index.html',
+        city=city,
+        temperature=temperature
+    ) # возвращаем HTML-шаблон и данные которые будут переданы в 
+    # шаблон для отображения на веб-странице
 
 if __name__ == '__main__':
     app.run(debug=True) # запуск приложения в режиме отладки
