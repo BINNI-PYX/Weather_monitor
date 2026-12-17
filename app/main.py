@@ -14,5 +14,9 @@ def home():
     ) # возвращаем HTML-шаблон и данные которые будут переданы в 
     # шаблон для отображения на веб-странице
 
+@app.route("/history")
+def history():
+    return render_template("history.html") # возвращаем HTML-шаблон для страницы истории
+
 if __name__ == '__main__':
     app.run(debug=True) # запуск приложения в режиме отладки
